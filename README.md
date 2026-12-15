@@ -29,11 +29,4 @@ Hi, I'm Hanxu Zhang! I am currently an M.Sc. student at [Tianjin University of T
 
 ---
 
-<div align="center">
 
-**Open to academic discussions and research collaborations.**
-
-[![Followers](https://img.shields.io/github/followers/zhxhzy?style=flat-square&logo=github&label=Followers&color=007EC6)](https://github.com/zhxhzy)
-[![Stars](https://img.shields.io/github/stars/zhxhzy?style=flat-square&logo=github&label=Total%20Stars&color=007EC6)](https://github.com/zhxhzy)
-
-</div>
