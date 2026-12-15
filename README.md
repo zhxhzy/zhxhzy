@@ -31,7 +31,7 @@ My research focuses on efficient visual architectures, multimodal perception, an
 ## 🔥 News
 
 - **[2026.12]** Our paper **CrackConcord** has been accepted to **AAAI 2027**.
-- **[2026]** Our paper **SCRWKV** has been accepted to **ICML 2026**.
+- **[2026.5]** Our paper **SCRWKV** has been accepted to **ICML 2026**.
 
 ---
 
