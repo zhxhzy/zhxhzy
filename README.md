@@ -23,10 +23,6 @@ I am currently a master's student at **Tianjin University of Technology (TJUT)**
 
 My research focuses on efficient visual architectures, multimodal perception, and data-efficient learning, with particular interests in developing lightweight and structure-aware models for dense prediction.
 
-### 🔬 Research Interests
-
-**Efficient Vision Models** · **Multimodal Learning** · **Data-Efficient Learning** · **Dense Prediction**
-
 ---
 
 ## 🔥 News
