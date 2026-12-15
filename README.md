@@ -22,14 +22,9 @@ I am currently a master's student at **Tianjin University of Technology (TJUT)**
 
 My research focuses on efficient visual architectures, multimodal perception, and data-efficient learning, with particular interests in developing lightweight and structure-aware models for dense prediction.
 
-I aim to bridge the gap between advanced visual intelligence and resource-constrained real-world applications.
+### 🔬 Research Interests
 
-## 🔬 Research Interests
-
-- **Efficient Vision Models** — Vision-RWKV, lightweight neural architectures, and linear-complexity modeling.
-- **Multimodal Learning** — Cross-modal interaction, multimodal fusion, and robust visual perception.
-- **Data-Efficient Learning** — Semi-supervised, weakly supervised, and few-shot learning.
-- **Dense Prediction** — Semantic segmentation, topology preservation, and structural health monitoring.
+**Efficient Vision Models** · **Multimodal Learning** · **Data-Efficient Learning** · **Dense Prediction**
 
 ---
 
@@ -46,44 +41,35 @@ I aim to bridge the gap between advanced visual intelligence and resource-constr
 
 **CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation**
 
-![AAAI](https://img.shields.io/badge/Conference-AAAI%202027-174A7E?style=flat-square)
-[![Stars](https://img.shields.io/github/stars/zhxhzy/CrackConcord?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/CrackConcord)
-[![Forks](https://img.shields.io/github/forks/zhxhzy/CrackConcord?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/CrackConcord)
-[![Last Commit](https://img.shields.io/github/last-commit/zhxhzy/CrackConcord?style=flat-square&color=2E8B57)](https://github.com/zhxhzy/CrackConcord)
-
 *AAAI Conference on Artificial Intelligence (AAAI), 2027.*
 
-> Exploring evidence-negotiated semi-supervised learning and efficient multimodal visual representation for structural crack segmentation under limited annotations.
+![AAAI](https://img.shields.io/badge/Conference-AAAI%202027-174A7E?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/zhxhzy/CrackConcord?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/CrackConcord)
+[![Forks](https://img.shields.io/github/forks/zhxhzy/CrackConcord?style=flat-square&color=007EC6)](https://github.com/zhxhzy/CrackConcord)
+[![Last Commit](https://img.shields.io/github/last-commit/zhxhzy/CrackConcord?style=flat-square&color=2E8B57)](https://github.com/zhxhzy/CrackConcord)
 
-**[Code & Project](https://github.com/zhxhzy/CrackConcord)**
+[**Code & Project**](https://github.com/zhxhzy/CrackConcord)
 
 ### SCRWKV
 
 **SCRWKV: Ultra-Compact Structure-Calibrated Vision-RWKV for Topological Crack Segmentation**
 
-![ICML](https://img.shields.io/badge/Conference-ICML%202026-7533B9?style=flat-square)
-[![Stars](https://img.shields.io/github/stars/zhxhzy/SCRWKV?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/SCRWKV)
-[![Forks](https://img.shields.io/github/forks/zhxhzy/SCRWKV?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/SCRWKV)
-[![Last Commit](https://img.shields.io/github/last-commit/zhxhzy/SCRWKV?style=flat-square&color=2E8B57)](https://github.com/zhxhzy/SCRWKV)
-
 **Hanxu Zhang**, Chen Jia, Hui Liu, Xu Cheng, Fan Shi, Shengyong Chen
 
 *International Conference on Machine Learning (ICML), 2026.*
 
-> Developing ultra-compact and structure-calibrated visual architectures with linear computational complexity for topology-preserving dense prediction.
+![ICML](https://img.shields.io/badge/Conference-ICML%202026-7533B9?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/zhxhzy/SCRWKV?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/SCRWKV)
+[![Forks](https://img.shields.io/github/forks/zhxhzy/SCRWKV?style=flat-square&color=007EC6)](https://github.com/zhxhzy/SCRWKV)
+[![Last Commit](https://img.shields.io/github/last-commit/zhxhzy/SCRWKV?style=flat-square&color=2E8B57)](https://github.com/zhxhzy/SCRWKV)
 
-**[Code & Project](https://github.com/zhxhzy/SCRWKV)**
+[**Code & Project**](https://github.com/zhxhzy/SCRWKV)
 
 ---
 
 ## 💡 Research Vision
 
-My long-term research goal is to develop compact, reliable, and generalizable visual intelligence systems that achieve a better balance between:
-
-- **Representation Capability** — Learning discriminative and structure-aware visual representations.
-- **Computational Efficiency** — Reducing model complexity without compromising predictive performance.
-- **Data Efficiency** — Learning effectively from limited annotations and heterogeneous modalities.
-- **Real-World Applicability** — Bridging academic research and practical deployment.
+Towards efficient, reliable, and structure-aware visual intelligence, bridging the gap between fundamental research and real-world applications.
 
 ---
 
