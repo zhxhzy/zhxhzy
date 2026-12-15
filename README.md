@@ -7,8 +7,9 @@
 
 Computer Vision · Efficient Deep Learning · Multimodal Learning
 
-[![Email](https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
-[![GitHub](https://img.shields.io/badge/GitHub-zhxhzy-181717?style=flat-square&logo=github)](https://github.com/zhxhzy)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
+[![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/zhxhzy)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-333333?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.hk/citations?user=Zn9x2kYAAAAJ&hl=en)
 
 *Less Computation. Better Perception.*
 
