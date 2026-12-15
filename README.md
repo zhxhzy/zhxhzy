@@ -1,113 +1,97 @@
-<!--
+
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&width=600&lines=Hi,+I'm+Hanxu+Zhang+👋;Graduate+Student+@+TJUT;ICML+2026+Author+🚀;AI+%2F+Computer+Vision+Researcher" alt="Typing SVG" />
+
+# Hanxu Zhang
+
+**M.Sc. Student @ Tianjin University of Technology**
+
+Computer Vision · Efficient Deep Learning · Multimodal Learning
+
+[![Email](https://img.shields.io/badge/Email-Contact-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
+[![GitHub](https://img.shields.io/badge/GitHub-zhxhzy-181717?style=flat-square&logo=github)](https://github.com/zhxhzy)
+
+*Less Computation. Better Perception.*
+
 </div>
-
-<br>
--->
-
-### 🎓 About Me
-
-* 🎓 I'm currently a Graduate Student at **Tianjin University of Technology**.
-* 🔬 My research interests focus on **Computer Vision, Semantic Segmentation, and Model Lightweighting**.
-* 💡 I'm passionate about building efficient, robust, and deployable AI systems for real-world applications.
-* 📫 How to reach me: **zhanghanxu@stud.tjut.edu.cn**
 
 ---
 
-### 🏆 Highlight: Latest Publication
+## 🎓 About Me
 
-<div align="center">
-  <a href="https://github.com/zhxhzy/SCRWKV">
-    <img src="https://img.shields.io/badge/Accepted_at-ICML_2026-8A2BE2?style=for-the-badge&logo=jupyter" alt="ICML 2026 Badge"/>
-  </a>
-</div>
+I am currently a master's student at **Tianjin University of Technology (TJUT)**, China.
+
+My research focuses on efficient visual architectures, multimodal perception, and data-efficient learning, with particular interests in developing lightweight and structure-aware models for dense prediction.
+
+I aim to bridge the gap between advanced visual intelligence and resource-constrained real-world applications.
+
+## 🔬 Research Interests
+
+- **Efficient Vision Models** — Vision-RWKV, lightweight neural architectures, and linear-complexity modeling.
+- **Multimodal Learning** — Cross-modal interaction, multimodal fusion, and robust visual perception.
+- **Data-Efficient Learning** — Semi-supervised, weakly supervised, and few-shot learning.
+- **Dense Prediction** — Semantic segmentation, topology preservation, and structural health monitoring.
+
+---
+
+## 🔥 News
+
+- **[2026.12]** Our paper **CrackConcord** has been accepted to **AAAI 2027**.
+- **[2026]** Our paper **SCRWKV** has been accepted to **ICML 2026**.
+
+---
+
+## 📚 Selected Publications
+
+### CrackConcord
+
+**CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation**
+
+![AAAI](https://img.shields.io/badge/Conference-AAAI%202027-174A7E?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/zhxhzy/CrackConcord?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/CrackConcord)
+[![Forks](https://img.shields.io/github/forks/zhxhzy/CrackConcord?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/CrackConcord)
+[![Last Commit](https://img.shields.io/github/last-commit/zhxhzy/CrackConcord?style=flat-square&color=2E8B57)](https://github.com/zhxhzy/CrackConcord)
+
+*AAAI Conference on Artificial Intelligence (AAAI), 2027.*
+
+> Exploring evidence-negotiated semi-supervised learning and efficient multimodal visual representation for structural crack segmentation under limited annotations.
+
+**[Code & Project](https://github.com/zhxhzy/CrackConcord)**
+
+### SCRWKV
 
 **SCRWKV: Ultra-Compact Structure-Calibrated Vision-RWKV for Topological Crack Segmentation**
 
-*Hanxu Zhang, Chen Jia, Hui Liu, Xu Cheng, Fan Shi, Shengyong Chen*
+![ICML](https://img.shields.io/badge/Conference-ICML%202026-7533B9?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/zhxhzy/SCRWKV?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/SCRWKV)
+[![Forks](https://img.shields.io/github/forks/zhxhzy/SCRWKV?style=flat-square&logo=github&color=007EC6)](https://github.com/zhxhzy/SCRWKV)
+[![Last Commit](https://img.shields.io/github/last-commit/zhxhzy/SCRWKV?style=flat-square&color=2E8B57)](https://github.com/zhxhzy/SCRWKV)
 
-> We proposed a novel architecture that achieves SOTA performance in structural crack segmentation while maintaining linear computational complexity, making it ideal for edge deployment.
->
-> [💻 Code & Project](https://github.com/zhxhzy/SCRWKV)
+**Hanxu Zhang**, Chen Jia, Hui Liu, Xu Cheng, Fan Shi, Shengyong Chen
+
+*International Conference on Machine Learning (ICML), 2026.*
+
+> Developing ultra-compact and structure-calibrated visual architectures with linear computational complexity for topology-preserving dense prediction.
+
+**[Code & Project](https://github.com/zhxhzy/SCRWKV)**
 
 ---
 
-### 🔬 Research & Projects
+## 💡 Research Vision
 
-* 🌟 **Structural Health Monitoring:** Developing vision-based solutions for automated infrastructure inspection, facilitating real-time inference on edge devices.
-* 🚀 **Efficient Architectures:** Exploring linear-complexity visual models to replace traditional heavy Transformers in dense prediction tasks.
-* 💻 **Open Source Community:** Actively maintaining research codebases, multi-modal datasets, and providing reproducible baselines for the community.
+My long-term research goal is to develop compact, reliable, and generalizable visual intelligence systems that achieve a better balance between:
+
+- **Representation Capability** — Learning discriminative and structure-aware visual representations.
+- **Computational Efficiency** — Reducing model complexity without compromising predictive performance.
+- **Data Efficiency** — Learning effectively from limited annotations and heterogeneous modalities.
+- **Real-World Applicability** — Bridging academic research and practical deployment.
 
 ---
-
-<!--
-### 🎮 Other
-
-<div style="width: 100% !important; margin: 0 auto;">
-
-<table width="100%" align="center" cellspacing="0" cellpadding="0" border="0" style="width: 100%; border-collapse: collapse;">
-
-  <tr>
-    <td rowspan="4" width="38%" align="center" valign="middle"
-        bgcolor="#eef6f7"
-        style="border: none !important; padding: 12px;">
-      <img src="https://github.com/zhxhzy/Figures/blob/main/bbc8a9ef-eff1-4345-a317-279923ed468f.png?raw=true"
-           width="100%"
-           alt="Blue sea"
-           style="display: block; width: 100%; height: auto;" />
-    </td>
-
-    <td width="62%" align="center" valign="middle"
-        bgcolor="#f8fbfc"
-        style="border: none !important; padding: 18px 22px;">
-      <i><b>"A quiet mind turns complex ideas into clear code."</b></i>
-      <br><br>
-      <sub><i>平静的心，能将复杂的想法写成清晰的代码。</i></sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle"
-        bgcolor="#f7f4ee"
-        style="border: none !important; padding: 18px 22px;">
-      <i><b>"Do not rush to bloom; roots also grow in silence."</b></i>
-      <br><br>
-      <sub>不必急着盛开，根也在沉默中生长。</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle"
-        bgcolor="#f2f6f8"
-        style="border: none !important; padding: 18px 22px;">
-      <i><b>"The climb is quiet, but every step changes the view."</b></i>
-      <br><br>
-      <sub>攀登很安静，但每一步都在改变眼前的风景。</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" valign="middle"
-        bgcolor="#eef4f1"
-        style="border: none !important; padding: 18px 22px;">
-      <i><b>"Some nights are for resting, not for giving up."</b></i>
-      <br><br>
-      <sub>有些夜晚是用来休息的，不是用来放弃的。</sub>
-    </td>
-  </tr>
-
-</table>
-
-</div>
-
-<br>
--->
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zhxhzy/zhxhzy/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zhxhzy/zhxhzy/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/zhxhzy/zhxhzy/output/github-contribution-grid-snake.svg">
-  </picture>
+
+**Open to academic discussions and research collaborations.**
+
+[![Followers](https://img.shields.io/github/followers/zhxhzy?style=flat-square&logo=github&label=Followers&color=007EC6)](https://github.com/zhxhzy)
+[![Stars](https://img.shields.io/github/stars/zhxhzy?style=flat-square&logo=github&label=Total%20Stars&color=007EC6)](https://github.com/zhxhzy)
+
 </div>
