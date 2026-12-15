@@ -12,16 +12,20 @@ Hi, I'm Hanxu Zhang! I am currently an M.Sc. student at [Tianjin University of T
 - **[2026.12]** Our paper **CrackConcord** has been accepted to **AAAI 2027**.
 - **[2026.05]** Our paper **SCRWKV** has been accepted to **ICML 2026**.
 
+
 ## 📝 Selected Publications
 
-- `AAAI 2027` [CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation](https://github.com/zhxhzy/CrackConcord).  
+- `AAAI 2027` [CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation](https://arxiv.org/abs/2612.22325). **Hanxu Zhang**, Chen Jia, Hui Liu, Xu Cheng, Fan Shi. |
+  [arXiv](https://arxiv.org/abs/2612.22325) |
   [Code](https://github.com/zhxhzy/CrackConcord) |
   [![Code Stars](https://img.shields.io/github/stars/zhxhzy/CrackConcord?style=social&label=Code%20Stars)](https://github.com/zhxhzy/CrackConcord)
+  [![Forks](https://img.shields.io/github/forks/zhxhzy/CrackConcord?style=social&label=Forks)](https://github.com/zhxhzy/CrackConcord/forks)
 
-- `ICML 2026` [SCRWKV: Ultra-Compact Structure-Calibrated Vision-RWKV for Topological Crack Segmentation](https://github.com/zhxhzy/SCRWKV).  
-  **Hanxu Zhang**, Chen Jia, Hui Liu, Xu Cheng, Fan Shi, Shengyong Chen.  
+- `ICML 2026` [SCRWKV: Ultra-Compact Structure-Calibrated Vision-RWKV for Topological Crack Segmentation](https://proceedings.mlr.press/v306/zhang26bu.html). **Hanxu Zhang**, Chen Jia, Hui Liu, Xu Cheng, Fan Shi, Shengyong Chen. |
+  [arXiv](https://arxiv.org/abs/2605.14926) |
   [Code](https://github.com/zhxhzy/SCRWKV) |
   [![Code Stars](https://img.shields.io/github/stars/zhxhzy/SCRWKV?style=social&label=Code%20Stars)](https://github.com/zhxhzy/SCRWKV)
+  [![Forks](https://img.shields.io/github/forks/zhxhzy/SCRWKV?style=social&label=Forks)](https://github.com/zhxhzy/SCRWKV/forks)
 
 ---
 
