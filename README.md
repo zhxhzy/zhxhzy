@@ -1,73 +1,27 @@
 
-<div align="center">
-
 # Hanxu Zhang
 
-**M.Sc. Student @ Tianjin University of Technology**
+Hi, I'm Hanxu Zhang! I am currently an M.Sc. student at [Tianjin University of Technology](https://www.tjut.edu.cn/). My research interests lie in **Computer Vision, Efficient Neural Architectures, Multimodal Learning, and Data-Efficient Learning**. My research particularly focuses on developing lightweight and structure-aware vision models. My papers have been accepted to **ICML** and **AAAI**.
 
-Computer Vision · Efficient Deep Learning · Multimodal Learning
-
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
-[![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/zhxhzy)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-333333?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.hk/citations?user=Zn9x2kYAAAAJ&hl=en)
-
-*Less Computation. Better Perception.*
-
-</div>
-
----
-
-<div align="center">
-
-# Hanxu Zhang
-
-**M.Sc. Student @ Tianjin University of Technology**
-
-Computer Vision · Efficient Deep Learning · Multimodal Learning
-
-[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
-[![GitHub](https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white)](https://github.com/zhxhzy)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-333333?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.hk/citations?user=Zn9x2kYAAAAJ&hl=en)
-
-*Less Computation. Better Perception.*
-
-</div>
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Hanxu%20Zhang-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.hk/citations?user=Zn9x2kYAAAAJ&hl=en)
+[![GitHub](https://img.shields.io/badge/GitHub-zhxhzy-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/zhxhzy)
+[![Email](https://img.shields.io/badge/Email-zhanghanxu%40stud.tjut.edu.cn-C34D32?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
 
 ## 🔥 News
 
-- **[2026.12]** Our work on evidence-negotiated semi-supervised multimodal learning, **CrackConcord**, has been accepted to **AAAI 2027**.
-- **[2026.05]** Our work on ultra-compact structure-calibrated Vision-RWKV, **SCRWKV**, has been accepted to **ICML 2026**.
+- **[2026.12]** Our paper **CrackConcord** has been accepted to **AAAI 2027**.
+- **[2026.05]** Our paper **SCRWKV** has been accepted to **ICML 2026**.
 
-## 📚 Selected Publications
+## 📝 Selected Publications
 
-![AAAI](https://img.shields.io/badge/AAAI%202027-333333?style=flat-square)
-**CrackConcord**
-<a href="https://github.com/zhxhzy/CrackConcord">[Code]</a>
+- `AAAI 2027` [CrackConcord: Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation](https://github.com/zhxhzy/CrackConcord).  
+  [Code](https://github.com/zhxhzy/CrackConcord) |
+  [![Code Stars](https://img.shields.io/github/stars/zhxhzy/CrackConcord?style=social&label=Code%20Stars)](https://github.com/zhxhzy/CrackConcord)
 
-Evidence-Negotiated Semi-Supervised Vision-RWKV for Lightweight Multimodal Crack Segmentation
-
-*AAAI Conference on Artificial Intelligence, 2027.*
-
-<br>
-
-![ICML](https://img.shields.io/badge/ICML%202026-333333?style=flat-square)
-**SCRWKV**
-<a href="https://github.com/zhxhzy/SCRWKV">[Code]</a>
-
-Ultra-Compact Structure-Calibrated Vision-RWKV for Topological Crack Segmentation
-
-*International Conference on Machine Learning, 2026.*
-
----
-
-<div align="center">
-
-*Open to academic discussions and research collaborations.*
-
-[![Followers](https://img.shields.io/github/followers/zhxhzy?style=flat-square&logo=github&label=Followers&color=333333)](https://github.com/zhxhzy)
-[![Stars](https://img.shields.io/github/stars/zhxhzy?style=flat-square&logo=github&label=Total%20Stars&color=333333)](https://github.com/zhxhzy)
-
-</div>
+- `ICML 2026` [SCRWKV: Ultra-Compact Structure-Calibrated Vision-RWKV for Topological Crack Segmentation](https://github.com/zhxhzy/SCRWKV).  
+  **Hanxu Zhang**, Chen Jia, Hui Liu, Xu Cheng, Fan Shi, Shengyong Chen.  
+  [Code](https://github.com/zhxhzy/SCRWKV) |
+  [![Code Stars](https://img.shields.io/github/stars/zhxhzy/SCRWKV?style=social&label=Code%20Stars)](https://github.com/zhxhzy/SCRWKV)
 
 ---
 
