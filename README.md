@@ -65,11 +65,6 @@ My research focuses on efficient visual architectures, multimodal perception, an
 
 [**Code & Project**](https://github.com/zhxhzy/SCRWKV)
 
----
-
-## 💡 Research Vision
-
-Towards efficient, reliable, and structure-aware visual intelligence, bridging the gap between fundamental research and real-world applications.
 
 ---
 
