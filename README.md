@@ -1,12 +1,12 @@
 
 # Hanxu Zhang
 
-Hi, I'm Hanxu Zhang! I am currently an M.Sc. student at [Tianjin University of Technology](https://www.tjut.edu.cn/). My research interests lie in **Computer Vision, Efficient Neural Architectures, Multimodal Learning, and Data-Efficient Learning**. My research particularly focuses on developing lightweight and structure-aware vision models. My papers have been accepted to **ICML** and **AAAI**.
+Hi, I'm Hanxu Zhang! I am currently an M.Sc. student at [Tianjin University of Technology](https://www.tjut.edu.cn/). My research interests include **Computer Vision, Efficient Neural Architectures, Multimodal Learning, and Data-Efficient Learning**. I am particularly interested in developing lightweight and structure-aware models for efficient visual perception. My research has been accepted to **ICML** and **AAAI**.
 
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Hanxu%20Zhang-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com.hk/citations?user=Zn9x2kYAAAAJ&hl=en)
 [![GitHub](https://img.shields.io/badge/GitHub-zhxhzy-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/zhxhzy)
 [![Email](https://img.shields.io/badge/Email-zhanghanxu%40stud.tjut.edu.cn-C34D32?style=flat-square&logo=gmail&logoColor=white)](mailto:zhanghanxu@stud.tjut.edu.cn)
-
+![Profile Views](https://komarev.com/ghpvc/?username=zhxhzy&label=Profile%20Views&color=777777&style=flat-square)
 ## 🔥 News
 
 - **[2026.12]** Our paper **CrackConcord** has been accepted to **AAAI 2027**.
