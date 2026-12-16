@@ -29,4 +29,10 @@ Hi, I'm Hanxu Zhang! I am currently an M.Sc. student at [Tianjin University of T
 
 ---
 
+## 🌿 Beyond Research
 
+Outside of research, I enjoy listening to music, working out, and playing video games.
+
+🎧 Music · 🏋️ Fitness · 🎮 Gaming
+
+*Stay curious, stay calm, and keep moving forward.*
